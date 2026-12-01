@@ -1,6 +1,6 @@
-# Nexus Home Offers landing page clone
+# Emerald City Investors landing page clone
 
-Static, pixel-faithful copy of the live Nexus Home Offers landing page.
+Static, pixel-faithful copy of the live Emerald City Investors landing page.
 
 ## Run locally
 

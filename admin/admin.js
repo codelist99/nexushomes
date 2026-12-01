@@ -1,5 +1,5 @@
 (() => {
-  const state = { pin: sessionStorage.getItem('nexus_admin_pin') || '', leads: [], stats: {} };
+  const state = { pin: sessionStorage.getItem('emerald_admin_pin') || '', leads: [], stats: {} };
   const $ = (selector) => document.querySelector(selector);
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
   const formatDate = (value) => new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(value));
@@ -55,7 +55,7 @@
   }
 
   function logout(message = '') {
-    sessionStorage.removeItem('nexus_admin_pin');
+    sessionStorage.removeItem('emerald_admin_pin');
     state.pin = '';
     $('#dashboard').hidden = true;
     $('#login').hidden = false;
@@ -67,7 +67,7 @@
   $('#pin-form').addEventListener('submit', async event => {
     event.preventDefault();
     state.pin = $('#pin').value.trim();
-    sessionStorage.setItem('nexus_admin_pin', state.pin);
+    sessionStorage.setItem('emerald_admin_pin', state.pin);
     showDashboard();
   });
   $('#logout').addEventListener('click', () => logout());

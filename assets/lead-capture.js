@@ -22,13 +22,13 @@
       email: document.getElementById('input_3_2')?.value,
       informationalConsent: document.getElementById('input_3_8_1')?.checked,
       marketingConsent: document.getElementById('input_3_10_1')?.checked,
-      source: 'nexus-home-offers'
+      source: 'emerald-city-investors'
     };
 
-    let message = form.querySelector('.nexus-form-message');
+    let message = form.querySelector('.emerald-form-message');
     if (!message) {
       message = document.createElement('div');
-      message.className = 'nexus-form-message';
+      message.className = 'emerald-form-message';
       message.style.cssText = 'margin:14px 0 0;padding:12px 14px;border-radius:6px;text-align:center;font-weight:700;';
       form.appendChild(message);
     }
