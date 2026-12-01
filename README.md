@@ -11,4 +11,13 @@ npm run dev
 
 Then open <http://localhost:3000>.
 
-The mirrored page currently uses the original site's hosted fonts, images, styles, links, and form endpoint so its visual presentation and behavior remain aligned with the source offer.
+The mirrored page uses the original site's hosted fonts, images, styles, and links so its visual presentation remains aligned with the source offer. Form submissions are stored in the connected Neon Postgres database.
+
+## Admin
+
+Open `/admin` and enter the `ADMIN_PIN` configured in Vercel. The streamlined dashboard contains an overview and searchable lead inbox.
+
+Required environment variables:
+
+- `DATABASE_URL` — injected automatically by the connected Neon integration
+- `ADMIN_PIN` — protects access to lead data

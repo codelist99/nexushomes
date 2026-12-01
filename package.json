@@ -6,6 +6,9 @@
     "dev": "serve . -l 3000",
     "start": "serve . -l 3000"
   },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  },
   "devDependencies": {
     "serve": "^14.2.4"
   }
